@@ -1,14 +1,60 @@
+@keyframes Wiggle{
+    0% { transform: rotate(-15deg); }
+    25% { transform: rotate(0deg); }
+    50% { transform: rotate(15deg); }
+    75% { transform: rotate(0deg); }
+    100% { transform: rotate(-15deg); }
+}
+
 body{
     margin: 0px;
 }
 
+.github_icon{
+    --fa-animation-duration: 0s;
+    color: white;
+}
 
+#Pimino_Git{
+    --fa-animation-duration: 0s;
+    color: white;
+}
 
+#Pimino_Link{
+    font-size: 22px;
+    color: white;
+}
+
+#Pimino_Link:hover{
+    #Pimino_Git{
+        --fa-animation-delay: 1s;
+        --fa-animation-timing: ease-in-out;
+        --fa-animation-duration: 2s;
+        
+        color: lightblue;
+    }
+
+    color: goldenrod;
+}
+
+#Pimino_Music{
+    color: black;
+    background: white;
+
+    --fa-border-color: white;
+    --fa-border-padding: 1px;
+
+    offset-rotate: 45deg;
+
+    animation-name: Wiggle;
+    animation-duration: 2.5s;
+    animation-iteration-count: infinite;
+}
 
 #Melody_Section{
-    padding: 0px 0px 5px 03px;
     margin: 0px;
-
+    padding: 0px 5px 3px 5px;
+    
     font-size: larger;
     color: white;
 
@@ -16,9 +62,6 @@ body{
     background-color: black;
 
     animation-iteration-count: infinite;
-}
-
-#Melody_Section{
 }
 
 #Melody_Section strong{
