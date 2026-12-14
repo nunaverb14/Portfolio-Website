@@ -5,19 +5,47 @@ body{
 
 
 
-#Pimino_Div{
-    padding: 0px 5px 0px 5px;
+#Melody_Section{
+    padding: 0px 0px 5px 03px;
+    margin: 0px;
 
-    font-size:larger;
+    font-size: larger;
     color: white;
 
     
     background-color: black;
+
+    animation-iteration-count: infinite;
 }
 
+#Melody_Section{
+}
 
+#Melody_Section strong{
+    color: goldenrod;
+}
 
-#Pimino_P{
-    border: 5px, solid, blue;
+#Melody_P{
+    font-size: 24px;
     width: fit-content;
 }
+
+#Melody_Info{
+    display: flex;
+    margin: 0px;
+    padding-bottom: 5px;
+}
+
+#Melody_Info div{
+    margin: 0px;
+    padding: 5px;
+
+    font-size: 22px;
+    color: black;
+
+    width: 50%;
+
+    background-color: white;
+}
+
+
