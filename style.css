@@ -30,7 +30,9 @@ body{
     margin: 0px;
 }
 
-
+.Note{
+    font-size: medium;
+}
 
 .github_icon{
     --fa-animation-duration: 0s;
@@ -101,8 +103,8 @@ body{
 
 #Melody_Info{
     display: grid;
-    grid-template-columns: 2fr 2fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+
     margin: 0px;
     padding-bottom: 5px;
 }
@@ -118,5 +120,31 @@ body{
 
     background-color: white;
 }
+
+#Melody_Images{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    margin: 0px;
+    padding: 0px;
+}
+
+#Melody_Images p{
+    margin: 1px;
+    padding: 5px;
+
+    font-size: x-large;
+
+    border: 1px solid goldenrod;
+}
+
+#Melody_Images img{
+    width: 100%;
+
+    border: 1px dotted white;
+}
+
+
 
 
