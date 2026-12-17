@@ -54,7 +54,10 @@ body{
     animation-iteration-count: infinite;
 }
 
-
+.fa-canvas-square{
+    color: cyan;
+    background-color: black;
+}
 
 #Pimino_Div{
     background-color: goldenrod;
