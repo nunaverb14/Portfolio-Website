@@ -1,3 +1,5 @@
+/* Animations */
+
 @keyframes wiggle{
     0% {
         transform: rotate(-15deg);
@@ -25,6 +27,7 @@
         color: var(--off-color);
     }
 }
+
 
 body{
     margin: 0px;
@@ -61,6 +64,67 @@ body{
     background-color: black;
 }
 
+.toolkit-div{
+    padding: 10px;
+
+    background-color:whitesmoke;
+    li{
+        display: inline-block;
+
+        margin: 1px;
+        padding: 5px;
+
+        vertical-align: top;
+
+        width: 24%;
+        height: fit-content;
+
+        border-radius: 10px;
+
+        color: aqua;
+        background-color: black;
+    }
+
+    img{
+        float: left;
+    }
+
+    h2{
+        display: inline;
+
+        vertical-align: top;
+    }
+
+    p{
+        display: inline;
+
+        vertical-align: top;
+        
+        font-size: large;
+    }
+}
+
+.toolkit-logos{
+    width: 128px;
+}
+
+
+#toolkit-favorites{
+}
+
+#desmos-toolkit-card{
+    /* color: #147B3F, #91C2A4, #FAFEFB; */
+    border: 3px solid #91C2A4;
+
+    color: #147B3F;
+    background: #FAFEFB;
+
+    *{
+        margin: 2px;
+    }
+
+}
+
 
 /* Projects Page Styles */
 
@@ -73,18 +137,21 @@ body{
     margin-left: 5px;
 }
 
-#pimino-git{
-    --fa-animation-duration: 0s;
-    color: white;
-}
-
 #pimino-link{
     font-size: 22px;
     color: black;
     text-decoration: none;
 }
 
+#pimino-git{
+    --fa-animation-duration: 0s;
+    color: white;
+}
+
 #pimino-link:hover{
+    text-decoration:underline dotted;
+    color: white;
+    
     #pimino-git{
         --fa-animation-delay: 1s;
         --fa-animation-timing: ease-in-out;
@@ -92,9 +159,6 @@ body{
         
         color: black;
     }
-
-    text-decoration:underline dotted;
-    color: white;
 }
 
 /* Pimino Melody Styles */
@@ -108,10 +172,10 @@ body{
     color: white;
 
     background-color: black;
-}
 
-#melody-section strong{
-    color: goldenrod;
+    strong{
+        color: goldenrod;
+    }
 }
 
 #melody-p{
@@ -125,18 +189,18 @@ body{
 
     margin: 0px;
     padding-bottom: 5px;
-}
 
-#melody-info div{
-    margin: 0px;
-    padding: 5px;
+    div{
+        margin: 0px;
+        padding: 5px;
 
-    font-size: 22px;
-    color: black;
+        font-size: 22px;
+        color: black;
 
-    width: inherit;
+        width: inherit;
 
-    background-color: white;
+        background-color: white;
+    }
 }
 
 #melody-images{
@@ -146,19 +210,19 @@ body{
 
     margin: 0px;
     padding: 0px;
-}
 
-#melody-images p{
-    margin: 1px;
-    padding: 5px;
+    p{
+        margin: 1px;
+        padding: 5px;
 
-    font-size: x-large;
+        font-size: x-large;
 
-    border: 1px solid goldenrod;
-}
+        border: 1px solid goldenrod;
+    }
 
-#melody-images img{
-    width: 100%;
+    img{
+        width: 100%;
 
-    border: 1px dotted white;
+        border: 1px dotted white;
+    }
 }
