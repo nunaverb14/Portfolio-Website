@@ -68,15 +68,16 @@ body{
     padding: 10px;
 
     background-color:whitesmoke;
+
     li{
         display: inline-block;
 
         margin: 1px;
-        padding: 5px;
+        padding: 3px;
 
         vertical-align: top;
 
-        width: 24%;
+        width: 23.6%;
         height: fit-content;
 
         border-radius: 10px;
@@ -102,28 +103,65 @@ body{
         
         font-size: large;
     }
+
+    a{
+        color: inherit;
+    }
 }
 
 .toolkit-logos{
-    width: 128px;
+    width: 33%;
 }
 
 
 #toolkit-favorites{
+    background: #0ff1;
 }
 
 #desmos-toolkit-card{
-    /* color: #147B3F, #91C2A4, #FAFEFB; */
-    border: 3px solid #91C2A4;
-
-    color: #147B3F;
-    background: #FAFEFB;
+    /* colors: #147B3F, #91C2A4, #FAFEFB */
+    border: 5px solid #91C2A4;
+    color: #FAFEFB;
+    background: #147B3F;
 
     *{
-        margin: 2px;
+        margin: 3px;
     }
-
 }
+
+#canva-toolkit-card{
+    /* colors: #01C3CC, #2E87DA, #7328EF */
+    border: 5px solid #2E87DA;
+    color: #ffffff;
+    background: #01C3CC;
+
+    *{
+        margin: 3px;
+    }
+}
+
+#easyeda-toolkit-card{
+    /* colors: #1765f6, #6c97fa */
+    border: 5px solid #6c97fa;
+    color: #ffffff;
+    background: #1765f6;
+
+    *{
+        margin: 3px;
+    }
+}
+
+#youtube-toolkit-card{
+    /* colors: #FF0033, #FFFFFF, #000000 */
+    border: 5px solid #000000;
+    color: #FFFFFF;
+    background: #FF0033;
+
+    *{
+        margin: 3px;
+    }
+}
+
 
 
 /* Projects Page Styles */
