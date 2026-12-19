@@ -59,15 +59,24 @@ body{
 
 
 /* Home Page Styles */
-.coding-icon{
-    color: cyan;
-    background-color: black;
+.about-me-div{
+    margin: 0px;
+    padding: 0px 5px 0px 5px;
 }
 
-.toolkit-div{
-    padding: 10px;
+.coding-div{
+    margin: 0px;
+    padding: 0px 5px 0px 5px;
+}
 
-    background-color:whitesmoke;
+.coding-icon{
+    padding: 3px;
+}
+
+
+.toolkit-div{
+    margin: 0px auto;
+    padding: 0px 5px 0px 5px;
 
     li{
         display: inline-block;
@@ -107,6 +116,11 @@ body{
     a{
         color: inherit;
     }
+}
+
+#toolkit-div{
+    margin: 1px;
+    padding: 1px;
 }
 
 .toolkit-logos{
