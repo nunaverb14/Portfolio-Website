@@ -3,8 +3,10 @@ Welcome to my Portfolio Website. https://nunaverb14.github.io/Portfolio-Website/
 
 ## Layout
 
-### Home Page
+### Home Page*
 - About Me
+- Coding
+- Tools I Use
 
 ### Projects Page
 **Software**
@@ -16,7 +18,7 @@ Welcome to my Portfolio Website. https://nunaverb14.github.io/Portfolio-Website/
 
 **Hardware**
 - Pimino:
-  - Melody*
+  - Melody
   - Travel
 - GameBadge
 
