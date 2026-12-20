@@ -78,6 +78,8 @@ body{
     margin: 0px auto;
     padding: 0px 5px 0px 5px;
 
+    font-size: 1.125rem;
+
     li{
         display: inline-block;
 
@@ -86,10 +88,10 @@ body{
 
         vertical-align: top;
 
-        width: 23.625%;
+        width: 23.5%;
         height: fit-content;
 
-        border-radius: 10px;
+        border-radius: 12.5px;
 
         color: aqua;
         background-color: black;
@@ -101,8 +103,11 @@ body{
 
     h2{
         display: inline;
+        margin: 0px;
+        padding: 0px;
+        vertical-align: bottom;
 
-        vertical-align: top;
+        font-size: 1.375rem;
     }
 
     p :not(.toolkit-label){
@@ -110,10 +115,11 @@ body{
 
         vertical-align: top;
         
-        font-size: large;
+        font-size: inherit;
     }
 
     a{
+        font-size: inherit;
         color: inherit;
     }
 }
@@ -124,7 +130,7 @@ body{
 }
 
 .toolkit-logos{
-    width: 33%;
+    width: 28%;
 }
 
 .toolkit-label{
@@ -134,21 +140,22 @@ body{
     margin: 0px;
     padding: 2px;
 
-    border: 2px solid black;
-    border-radius: 10%;
+    border: 2px solid white;
+    border-radius: 12.5px;
 
-    width: 50px;
+    width: 13%;
 
     font-family: monospace;
-    font-size: 1.25em;
+    font-size: 1rem;
     font-weight: 900;
     text-align: center;
 
     color: #000000;
 }
 
+
 .toolkit-label-art{
-    background: lightgreen;
+    background: lightpink;
 }
 
 .toolkit-label-code{
@@ -156,67 +163,67 @@ body{
 }
 
 .toolkit-label-math{
-    background: lightblue;
+    background: lightcyan;
+}
+
+.toolkit-label-media{
+    background: plum;
+}
+
+.toolkit-label-tech{
+    background: lightyellow;
 }
 
 .toolkit-label-tool{
     background: lightgray;
 }
-.toolkit-label-video{
-    background: lightcoral;
-}
+
 
 #toolkit-favorites{
     background: #0ff1;
 }
 
-#desmos-toolkit-card{
+#toolkit-all{
+    background: #ccc1;
+}
+
+.toolkit-card{
+    border: 5px solid gray;
+    
+    *{
+        margin: 3px;
+    }
+}
+
+#toolkit-card-desmos{
     /* colors: #147B3F, #91C2A4, #FAFEFB */
-    border: 5px solid #91C2A4;
+    border-color: #91C2A4;
     color: #FAFEFB;
     background: #147B3F;
-
-    *{
-        margin: 3px;
-    }
 }
 
-#canva-toolkit-card{
+#toolkit-card-canva{
     /* colors: #01C3CC, #2E87DA, #7328EF */
-    border: 5px solid #2E87DA;
+    border-color: #2E87DA;
     color: #ffffff;
     background: #01C3CC;
-
-    *{
-        margin: 3px;
-    }
 }
 
-#easyeda-toolkit-card{
+#toolkit-card-easyeda{
     /* colors: #1765f6, #6c97fa */
-    border: 5px solid #6c97fa;
+    border-color: #6c97fa;
     color: #ffffff;
     background: #1765f6;
-
-    *{
-        margin: 3px;
-    }
 }
 
-#youtube-toolkit-card{
+#toolkit-card-youtube{
     /* colors: #FF0033, #FFFFFF, #000000 */
-    border: 5px solid #000000;
+    border-color: #000000;
     color: #FFFFFF;
     background: #FF0033;
-
-    *{
-        margin: 3px;
-    }
 }
 
-#toolkit-all{
 
-}
 
 
 
