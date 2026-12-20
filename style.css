@@ -86,7 +86,7 @@ body{
 
         vertical-align: top;
 
-        width: 23.6%;
+        width: 23.625%;
         height: fit-content;
 
         border-radius: 10px;
@@ -105,7 +105,7 @@ body{
         vertical-align: top;
     }
 
-    p{
+    p :not(.toolkit-label){
         display: inline;
 
         vertical-align: top;
@@ -127,6 +127,44 @@ body{
     width: 33%;
 }
 
+.toolkit-label{
+    display: inline-block;
+    vertical-align: middle;
+
+    margin: 0px;
+    padding: 2px;
+
+    border: 2px solid black;
+    border-radius: 10%;
+
+    width: 50px;
+
+    font-family: monospace;
+    font-size: 1.25em;
+    font-weight: 900;
+    text-align: center;
+
+    color: #000000;
+}
+
+.toolkit-label-art{
+    background: lightgreen;
+}
+
+.toolkit-label-code{
+    background: lightskyblue;
+}
+
+.toolkit-label-math{
+    background: lightblue;
+}
+
+.toolkit-label-tool{
+    background: lightgray;
+}
+.toolkit-label-video{
+    background: lightcoral;
+}
 
 #toolkit-favorites{
     background: #0ff1;
@@ -175,6 +213,20 @@ body{
         margin: 3px;
     }
 }
+
+#toolkit-all{
+
+}
+
+
+
+
+
+
+
+
+
+
 
 
 
