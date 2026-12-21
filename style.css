@@ -76,14 +76,14 @@ body{
 
 .toolkit-div{
     margin: 0px auto;
-    padding: 0px 5px 0px 5px;
+    padding: 0px 0px 0px 5px;
 
     font-size: 1.125rem;
 
     li{
         display: inline-block;
 
-        margin: 1px;
+        margin: 0px 3px 4px 0px;
         padding: 3px;
 
         vertical-align: top;
@@ -133,6 +133,7 @@ body{
     width: 28%;
 }
 
+
 .toolkit-label{
     display: inline-block;
     vertical-align: middle;
@@ -141,18 +142,17 @@ body{
     padding: 2px;
 
     border: 2px solid white;
-    border-radius: 12.5px;
+    border-radius: 11px;
 
-    width: 13%;
+    width: 12%;
 
     font-family: monospace;
-    font-size: 1rem;
+    font-size: 0.875rem;
     font-weight: 900;
     text-align: center;
 
     color: #000000;
 }
-
 
 .toolkit-label-art{
     background: lightpink;
@@ -193,20 +193,25 @@ body{
     *{
         margin: 3px;
     }
+    
+    h2{
+        font-family: monospace;
+        font-size: 1.125rem;
+    }
 }
 
 #toolkit-card-desmos{
-    /* colors: #147B3F, #91C2A4, #FAFEFB */
-    border-color: #91C2A4;
-    color: #FAFEFB;
-    background: #147B3F;
+    /* colors: #147b3f, #91c2a4, #fafefb */
+    border-color: #91c2a4;
+    color: #fafefb;
+    background: #147b3f;
 }
 
 #toolkit-card-canva{
-    /* colors: #01C3CC, #2E87DA, #7328EF */
-    border-color: #2E87DA;
+    /* colors: #01c3cc, #2e87da, #7328ef */
+    border-color: #2e87da;
     color: #ffffff;
-    background: #01C3CC;
+    background: #01c3cc;
 }
 
 #toolkit-card-easyeda{
@@ -217,10 +222,80 @@ body{
 }
 
 #toolkit-card-youtube{
-    /* colors: #FF0033, #FFFFFF, #000000 */
+    /* colors: #ff0033, #ffffff, #000000 */
+    border-color: #000000;
+    color: #ffffff;
+    background: #ff0033;
+}
+
+#toolkit-card-google-slides{
+    /* colors: #f2b31c, #ffffff */
+    border-color: #f2b31c;
+    color: #000000;
+    background: #ffffff;
+}
+
+#toolkit-card-piskel{
+    /* colors: #0000ff, #00ff00, #ff0000 */
+    border-color: #0000ff;
+    color: #000000;
+    background: #00ff00;
+}
+
+#toolkit-card-microsoft-paint{
+    /* colors: #f25022, #7Fba00, #00a4ef, #ffb900 */
+    border-color: #7Fba00;
+    color: #000000;
+    background: #00a4ef;
+}
+
+#toolkit-card-vscode{
+    /* colors: #0082D0, #24ACF2 */
+    border-color: #24ACF2;
+    color: #FFFFFF;
+    background: #0082D0;
+}
+
+#toolkit-card-arduino-ide{
+    /* colors: #00979D */
     border-color: #000000;
     color: #FFFFFF;
-    background: #FF0033;
+    background: #00979D;
+}
+
+#toolkit-card-thonny-ide{
+    /* colors: */
+    border-color: #808080;
+    color: #000000;
+    background: #ffffff;
+}
+
+#toolkit-card-image2stl{
+    /* colors: #54a1c5, #84d1f5, #333333 */
+    border-color: #54a1c5;
+    color: #333333;
+    background: #84d1f5;
+}
+
+#toolkit-card-iloveimg{
+    /* colors: #4d90fe, #33333b */
+    border-color: #33333b;
+    color: #ffffff;
+    background: #4d90fe;
+}
+
+#toolkit-card-rpi-imager{
+    /* colors: #46af4b, #e30a33 */
+    border-color: #e30a33;
+    color: #000000;
+    background: #46af4b;
+}
+
+#toolkit-card-balena-etcher{
+    /* colors:  */
+    border-color: #008080;
+    color: #000000;
+    background: #ff8c00;
 }
 
 
